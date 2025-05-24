@@ -3,6 +3,7 @@
 /**
  * @license    GPL 2 (http://www.gnu.org/licenses/gpl.html)
  *
+ * @author SoiBKK <info@soibangkok.online>
  * @author Myeongjin <aranet100@gmail.com>
  */
 $lang['btn_dw_edit']           = 'DW 편집';
@@ -39,4 +40,14 @@ $lang['js']['font_err_throw']  = '글꼴 서식 오류';
 $lang['js']['dwp_save_err']    = '바뀜을 저장할 수 없습니다:';
 $lang['js']['dwp_updated']     = '편집기 우선 순위 업데이트:';
 $lang['js']['dwp_not_sel']     = '편집기 우선 순위를 선택하지 않음: dw_users 그룹 환경 설정에 의해 결정될 것입니다';
+$lang['js']['stylesheet_oinfo'] = '정보';
+$lang['js']['stylesheet_cinfo'] = '정보 닫기';
 $lang['uprofile_title']        = '기본 편집기 선택';
+$lang['btn_val_dw_fb']         = 'DW 파일브라우저';
+$lang['btn_val_ckg_fb']        = 'CKG 파일브라우저';
+$lang['btn_title_dw_fb']       = '저장 후 에디터를 닫고 DW 파일브라우저로 전환';
+$lang['btn_title_ckg_fb']      = '저장 후 에디터를 닫고 CKG 파일브라우저로 전환';
+$lang['sym_not created_1']     = '새로 만들 수 없음';
+$lang['style_sheet']           = '스타일 시트 만들기';
+$lang['stylesheet_oinfo']      = '정보';
+$lang['stylesheet_cinfo']      = '정보 닫기';
