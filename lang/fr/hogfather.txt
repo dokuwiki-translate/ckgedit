@@ -1,0 +1,1 @@
+Cette version de ckgedit a été adaptée pour la distribution dokuwiki de Hogfather. La différence la plus significative par rapport aux versions précédentes est qu’il n’a plus accès au navigateur de fichiers ckgedit. Il utilise plutôt l’application média dokuwiki pour les médias et son linkwiz pour les liens internes. Voir [[doku>plugin :ckgedit#note_on_hogfather]] 

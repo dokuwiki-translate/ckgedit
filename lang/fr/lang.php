@@ -2,7 +2,8 @@
 
 /**
  * @license    GPL 2 (http://www.gnu.org/licenses/gpl.html)
- * @author Hérisson grognon <dodoperso@laposte.net>
+ *
+ * @author Lolonunu <sopralolo39@gmail.com>
  * @author Hérisson grognon <dodoperso@laposte.net>
  * @author Schplurtz le Déboulonné <Schplurtz@laposte.net>
  * @author salabdou <salabdou@gmail.com>
@@ -32,7 +33,6 @@ $lang['btn_draft']             = 'Obtenir le brouillon';
 $lang['title_draft']           = 'Voir, Afficher, Éditer le brouillon';
 $lang['btn_exit_draft']        = 'Quitter le brouillon';
 $lang['title_exit_draft']      = 'Retourner au document courant';
-$lang['draft_msg']             = 'Ce document a un brouillon. Le bouton Obtenir/Quitter le brouillon bascule entre ce document et le brouillon. Vous pouvez éditer et sauver l\'un ou l\'autre.';
 $lang['draft_msg']             = 'Ce document a un brouillon. Le bouton Obtenir/Quitter Brouillon bascule entre ce document et le brouillon. Vous pouvez éditer et sauver l\'un ou l\'autre.';
 $lang['whats_this']            = 'Qu\'est-ce que c\'est ?';
 $lang['complex_tables']        = 'Autoriser les tableaux complexes';
@@ -53,6 +53,10 @@ $lang['js']['on']              = 'Marche';
 $lang['js']['off']             = 'Arrêt';
 $lang['js']['broken_image_1']  = 'Utilisez le greffon imagePaste avec le gestionnaire de média de DokuWiki ou essayez l\'outil coller de MS Word (MS Word Paste Tool).';
 $lang['js']['broken_image_2']  = 'Coller des images de données brutes supérieures à 2,5M peut bloquer. Cette image fait :';
+$lang['js']['stylesheet_oinfo'] = 'Informations';
+$lang['js']['stylesheet_cinfo'] = 'Fermer Inforamations';
+$lang['js']['lock_msg']        = 'Votre droit de modifier cette page va expirer dans une minute.';
+$lang['js']['willexpire']      = 'Votre droit de modifier cette page expire dans une minute. \nPour éviter tout conflit, utilisez le bouton de sauvegarde pour réinitialiser le minuteur de verrouillage.';
 $lang['mediamgr_imgonly']      = 'Envoyer des images en utilisant la boîte de dialogue spécifique:';
 $lang['uprofile_title']        = 'Sélectionnez votre éditeur par défaut';
 $lang['btn_val_dw_fb']         = 'Gestionnaire de fichiers DW';
@@ -61,7 +65,6 @@ $lang['btn_title_dw_fb']       = 'Sauver, fermer l\'éditeur et passer au gestio
 $lang['btn_title_ckg_fb']      = 'Sauver, fermer l\'éditeur et passer au gestionnaire de fichiers CKG';
 $lang['formatdel']             = 'Balisage supprimé des entêtes: indisponible dans DokuWiki';
 $lang['fontdel']               = 'Polices différentes supprimées des liens: indisponible dans DokuWiki';
-$lang['ckgcke_conflict']       = 'Une copie de ckgedit a été détectée. L\'un des Ckgedit et ckgedit doit être désactivé.';
 $lang['ws_cantcopy']           = 'Pour la configuration de Winstyle: impossible de copier vers';
 $lang['ws_copiedhtaccess']     = 'Pour l’installation de Winstyle, copiez le fichier .htaccess avec sécurité activée dans data/media
 Voir ckgedit/fckeditor/userfiles/.htaccess.security';
@@ -77,3 +80,13 @@ $lang['ckg_img_paste_title']   = 'Arrêté pour prévenir les coller doubles, ou
 $lang['on']                    = 'Marche';
 $lang['off']                   = 'Arrêt';
 $lang['broken_image']          = 'Utilisez le greffon imagePaste avec le gestionnaire de média de DokuWiki  ou essayez l\'outil coller de MS Word (MS Word Paste Tool). Coller des images de données brutes supérieures à 2,5M peut bloquer. Cette image fait :';
+$lang['menu']                  = 'Outil CSS de l\'éditeur CKEditor';
+$lang['default_stylesheet']    = 'Créer une feuille de style pour le modèle actuel';
+$lang['alt_stylesheet']        = 'Créer une feuille de style pour un autre modèle';
+$lang['style_sheet']           = 'Créer une feuille de style';
+$lang['style_sheet_msg']       = 'Créer une feuille de style pour le modèle actuel :';
+$lang['alt_style_sheet_msg']   = 'Créer une feuille de style pour :';
+$lang['checkbox']              = 'Copier dans ckeditor/css';
+$lang['stylesheet_oinfo']      = 'Information';
+$lang['stylesheet_cinfo']      = 'Fermer Information';
+$lang['list_in_table']         = 'Dokuwiki ne prend pas en charge les listes dans les tableaux. Le balisage des listes a été supprimé, mais le contenu a été conservé.';
