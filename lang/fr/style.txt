@@ -1,0 +1,11 @@
+**Modèle actuel** \\
+
+Cette application vous permet de créer une feuille de style pour la fenêtre d'édition de CKEditor, basée sur votre modèle. Elle sera placée dans le dossier de votre modèle, dans le répertoire **Styles**, créé lors de l'enregistrement de la feuille de style. Cette feuille de style sera nommée **_styles.css**. Pour l'activer, deux actions sont nécessaires :
+
+- Elle doit être placée dans **ckgedit/ckeditor/css**. Cette opération est automatique si vous cochez la case **Copier dans ckeditor/css**.
+
+- L'option **style_sheet** dans les « Paramètres de configuration » doit être définie sur **true**.
+
+**Autres modèles : installés mais non activés** \\ Vous pouvez également créer des feuilles de style supplémentaires pour d'autres modèles enregistrés dans votre dossier **tpl**. Ces feuilles de style seront copiées dans le dossier Styles des modèles respectifs, mais pas dans **ckeditor/css**.
+
+----
