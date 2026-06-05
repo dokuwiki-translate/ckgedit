@@ -1,0 +1,1 @@
+Táto verzia ckgedit bola prispôsobená pre distribúciu DokuWiki hogfather. Najvýznamnejší rozdiel oproti predchádzajúcim verziám je, že už nemá prístup k prehliadaču súborov ckgedit. Namiesto toho používa na médiá aplikáciu médií DokuWiki a na interné odkazy jej linkwiz. Pozri [[doku>plugin:ckgedit#note_on_hogfather]]

@@ -1,0 +1,9 @@
+**Aktuálna šablóna** \\
+Pomocou tejto aplikácie môžete vytvoriť štýl pre okno úprav CKEditora založený na vašej šablóne. Štýl umiestni do priečinka vašej šablóny do adresára s názvom **Styles**, ktorý sa vytvorí pri uložení štýlu. Štýl bude pomenovaný **_styles.css**. Na aktiváciu tohto štýlu treba urobiť dve veci:
+
+  - musí byť umiestnený v **ckgedit/ckeditor/css**. Toto sa pre vás urobí automaticky, ak zaškrtnete políčko s názvom **Copy to ckeditor/css.**
+  - Možnosť **style_sheet** v ''Configuration Settings'' musí byť nastavená na **true**.
+
+**Ostatné šablóny: nainštalované, ale neaktivované** \\ Môžete tiež vytvoriť ďalšie štýly pre iné šablóny, ktoré máte uložené v priečinku **tpl**. Tieto sa skopírujú do priečinka Styles príslušných šablón, ale nie do **ckeditor/css**.
+
+----
